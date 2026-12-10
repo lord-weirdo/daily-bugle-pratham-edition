@@ -4,7 +4,7 @@
   --wine: #A92620;
   --bugle-red: #A92620;
   --bugle-dark: #1d1b19;
-  --bugle-condensed: Impact, "Haettenschweiler", "Arial Narrow Bold", "Franklin Gothic Heavy", sans-serif;
+  --bugle-condensed: Impact, var(--bugle-impact), var(--inner-display), "Haettenschweiler", "Arial Narrow Bold", "Franklin Gothic Heavy", sans-serif;
 }
 
 .bugle-masthead {
@@ -973,7 +973,7 @@ a.bugle-ear:focus-visible {
   padding-bottom: clamp(12px, 1.5vw, 24px);
 }
 
-.project-desk + .project-desk {
+.project-desk+.project-desk {
   margin-top: var(--desk-spacing);
 }
 
@@ -1010,8 +1010,7 @@ a.bugle-ear:focus-visible {
 @media (min-width: 901px) {
   .lead-project--flip {
     grid-template-columns:
-      minmax(0, 1fr)
-      minmax(0, min(calc((100% - var(--gap)) * 2 / 3), var(--lead-photo-limit)));
+      minmax(0, 1fr) minmax(0, min(calc((100% - var(--gap)) * 2 / 3), var(--lead-photo-limit)));
   }
 
   .lead-project--flip .project-copy {

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Libre_Franklin, Newsreader, Oswald } from "next/font/google";
+import { Anton, Libre_Franklin, Newsreader, Oswald } from "next/font/google";
 import localFont from "next/font/local";
 import { SiteAnalytics } from "./_components/analytics";
 import { edition } from "./_data/edition";
@@ -34,6 +34,12 @@ const neoContact = localFont({
   variable: "--neo-contact",
   display: "swap",
 });
+const bugleImpact = Anton({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--bugle-impact",
+  display: "swap",
+});
 const innerDisplay = Oswald({
   subsets: ["latin"],
   weight: ["600", "700"],
@@ -61,8 +67,7 @@ const siteUrl = publicUrl ? URL.parse(publicUrl) : null;
 if (publicUrl && (!siteUrl || !["https:", "http:"].includes(siteUrl.protocol) || siteUrl.username || siteUrl.password)) {
   throw new Error("SITE_URL must be an HTTP(S) URL without credentials.");
 }
-const socialUrl = siteUrl ? new URL(socialImage.src, siteUrl).href : socialImage.src;
-
+const socialUrl = siteUrl ? new URL(socialImage.src, siteUrl).href : socialI
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: `${edition.name} - Portfolio`,
@@ -78,7 +83,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${blackletter.variable} ${display.variable} ${body.variable} ${neoContact.variable} ${innerDisplay.variable} ${innerBody.variable} ${innerSans.variable}`}
+      className={`${blackletter.variable} ${display.variable} ${body.variable} ${neoContact.variable} ${bugleImpact.variable} ${innerDisplay.variable} ${innerBody.variable} ${innerSans.variable}`}
       suppressHydrationWarning
     >
       <head>
