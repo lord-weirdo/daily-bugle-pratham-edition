@@ -67,7 +67,7 @@ const siteUrl = publicUrl ? URL.parse(publicUrl) : null;
 if (publicUrl && (!siteUrl || !["https:", "http:"].includes(siteUrl.protocol) || siteUrl.username || siteUrl.password)) {
   throw new Error("SITE_URL must be an HTTP(S) URL without credentials.");
 }
-const socialUrl = siteUrl ? new URL(socialImage.src, siteUrl).href : socialI
+const socialUrl = siteUrl ? new URL(socialImage.src, siteUrl).href : socialImage.src;
 export const metadata: Metadata = {
   metadataBase: siteUrl,
   title: `${edition.name} - Portfolio`,
