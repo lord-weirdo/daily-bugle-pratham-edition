@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#A92620"/><path d="M6 6h52v52H6z" fill="none" stroke="#181512" stroke-width="3"/><text x="32" y="44" fill="#ffffff" font-family="Georgia,serif" font-style="italic" font-weight="900" font-size="32" text-anchor="middle">DB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-90 -90 1080.14 1080.141" width="64" height="64">
+  <rect x="-90" y="-90" width="1080.14" height="1080.141" rx="180" fill="#A92620" />
+  <circle cx="450.07" cy="450.07" r="415" fill="none" stroke="#FFF7E0" stroke-width="64" />
+  <g transform="translate(450.07 450.07) scale(0.84) translate(-450.07 -450.07)">
+    <!-- D -->
+    <path
+      fill="#FFF7E0"
+      fill-rule="evenodd"
+      d="M100.605 215.884h221.318l90.743 67.671V641.12l-90.743 65.694H100.605V215.884zm92 112.448 32.969 23.893v244.37h49.44c23.058 0 41.743-18.691 41.743-41.741v-184.78c0-23.058-18.685-41.742-41.743-41.742h-82.409z"
+    />
+    <!-- B -->
+    <path
+      fill="#FFF7E0"
+      fill-rule="evenodd"
+      d="M568.215 215.884H718l58 49v144l-42 42 54 48v156l-52 52H567.792l-89.665-65.694V283.555l90.088-67.671zm3.431 112.448 31.989 23.94v66h74c20 0 36-16 36-36v-18c0-20-16-36-36-36H571.646zm31.989 166v102.263h88c22 0 40-17.857 40-39.893v-26.37c0-20-16-36-36-36h-92z"
+    />
+  </g>
+</svg>
